@@ -128,9 +128,9 @@ for Nonhomothetic CES Preferences](https://www.dropbox.com/scl/fi/obu49nw8d74wye
 1. [Income-Driven Labor-Market Polarization](https://www.dropbox.com/scl/fi/p1ldxux66gdrieup4h5cw/cdm_rev.pdf?rlkey=933i7fr3f2em680aaegbryjxp&dl=0) with Diego Comin and Ana Danieli, [2022 WP version](https://www.dropbox.com/s/4c3ow4flycqnymd/cdm.pdf?dl=0)
     [online appendix 2022 version](https://www.dropbox.com/s/cu2hv6z8u9633rb/cdm_oa.pdf?dl=0), first version: July 2020, last update: May 2026. *Revise and Resubmit,<blue> Review of Economic Studies</blue>*.
     
-2. [The Stable Transformation Path](https://www.dropbox.com/scl/fi/42sxsm4ahgxeh9wgcwx8x/bkmo_july24.pdf?rlkey=3p22096kggjzi6zg2mopvgoj6&dl=0)
+2. [The Stable Transformation Path](https://www.dropbox.com/scl/fi/blcf4r3j510xtbcokbeir/bkmo_revision.pdf?rlkey=flqfai7phiqz65ofurt28gged&dl=0)
     with Francisco Buera, Joseph Kaboski and Daniel O'Connor, 
-    [online appendix](https://www.dropbox.com/scl/fi/g9fxctt7edatpbjxvptm4/bkmo_oa_july24.pdf?rlkey=re54p78yaiczlqq1ilzq8teu4&dl=0). *Revise and Resubmit,<blue> Review of Economic Studies</blue>*.
+    [online appendix](https://www.dropbox.com/scl/fi/9chksupundabvz51sx2y5/bkmo-onlineappendix.pdf?rlkey=cq1vlfqcb4lm1kx2d0jw5lb15&dl=0). *Revise and Resubmit,<blue> Review of Economic Studies</blue>*.
 
 3. [Engel’s Law Of The Land: Structural Change and The Rise of Spatial Disparities](https://www.dropbox.com/scl/fi/t7sime3p068ayols59bn0/EcoGeo-StructChange-HCDv2.pdf?rlkey=uijytd83754bhunhfp1to2liq&dl=0)  with Clement Bohr and Frédéric Robert-Nicoud,  *Revise and Resubmit,<blue> Journal of International Economics</blue>*.
 
