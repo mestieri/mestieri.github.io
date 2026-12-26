@@ -121,6 +121,8 @@ for Nonhomothetic CES Preferences](https://www.dropbox.com/scl/fi/obu49nw8d74wye
 8. [The Effects of Climate Change on Labor Reallocation](https://www.dropbox.com/scl/fi/zc0rm1srqxx0ulno75f9m/Brazil_Climate_ST.pdf?rlkey=dotk7locnrh5nqg28egzlrk7c&dl=0), with Christopher Albert, Paula Bustos, and Jacopo Ponticelli.
     
 9. [More Trade, Less Diffusion: Technology Transfers and the Dynamic Effects of Import Liberalization](https://www.dropbox.com/scl/fi/wtygmorv9cqyacdk134l7/dgm_new2.pdf?rlkey=mn1774z53x9ovskczce3qku8z&dl=0) with Ruben Gaetani and Gustavo de Souza.
+
+10. [Industrialization without Innovation](https://www.dropbox.com/scl/fi/lhvnulnu6xy31aycpuz6s/innovation_wo.pdf?rlkey=rcnlnio9zss4636ux30pn27ji&dl=0), with Paula Bustos, Juan Manuel Castro-Vincenzi, Joan Monras, and Jacopo Ponticelli.
   
    
 ## Submitted Papers or Under Revision
@@ -171,13 +173,11 @@ for Nonhomothetic CES Preferences](https://www.dropbox.com/scl/fi/obu49nw8d74wye
 
 2. Scale and Skill, with Diego Comin and Matthew Dey.
 
-3. Industrialization without Innovation, with Paula Bustos, Juan Manuel Castro-Vincenzi, Joan Monras, and Jacopo Ponticelli.
+3. Engel's Treadmill, with Clement Bohr and Emre Enes Yavuz.
 
-4. Engel's Treadmill, with Clement Bohr and Emre Enes Yavuz.
+4. What Goods do Countries Trade?, with Danial Lashkari.
 
-5. What Goods do Countries Trade?, with Danial Lashkari.
-
-6. Micro Assignment and Macro Elasticities, with Riccardo Bianchi-Vimercati.
+5. Micro Assignment and Macro Elasticities, with Riccardo Bianchi-Vimercati.
 
    
 
